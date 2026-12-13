@@ -4,9 +4,9 @@
 
 Code, seeds, day lists and small derived results for:
 
-> A. Huseinović and S. Uludag, "How Well Do Frame-Based Deep Detectors of PMU
-> Data-Integrity Attacks Generalize? A Multi-Year Study on Real
-> Distribution-Grid Synchrophasor Data," submitted to *IEEE Access*, 2026.
+> A. Huseinović, H. Bisgin, and S. Uludag, "What Single-Day Evaluations Miss:
+> Re-Evaluating a CNN Detector of Attacks on Real PMU Data," submitted to
+> *IEEE Access*, 2026.
 
 The paper evaluates frame-based CNN detectors of Repeat-Last-Value (RLV) and
 Mirroring (MA) data-integrity attacks on Phasor Measurement Unit (PMU) data,
